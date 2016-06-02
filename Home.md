@@ -1,6 +1,9 @@
 ## Welcome to the AllJoynClientLib wiki!
 
-## Topics
+#### [Getting Started](https://github.com/dotMorten/AllJoynClientLib/wiki/Getting-Started)
+New to this library? Start here
+[Go to wiki page](https://github.com/dotMorten/AllJoynClientLib/wiki/Getting-Started)
+
 
 #### [Adding custom device client plugins](https://github.com/dotMorten/AllJoynClientLib/wiki/Custom-DeviceClient-plugins)
 You can create and register custom device clients with the DeviceManager. <br/>
