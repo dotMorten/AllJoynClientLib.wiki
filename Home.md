@@ -3,9 +3,9 @@
 ## Topics
 
 #### [Adding custom device client plugins](https://github.com/dotMorten/AllJoynClientLib/wiki/Custom-DeviceClient-plugins)
-You can create and register custom device clients with the DeviceManager. 
-[Go to WIKI page](https://github.com/dotMorten/AllJoynClientLib/wiki/Custom-DeviceClient-plugins)
+You can create and register custom device clients with the DeviceManager. <br/>
+[Go to wiki page](https://github.com/dotMorten/AllJoynClientLib/wiki/Custom-DeviceClient-plugins)
 
 #### [Tips on working with the DeviceProviders library](https://github.com/dotMorten/AllJoynClientLib/wiki/DeviceProviders-library)
-The DeviceProviders library is lower-level library that powers this library. If the higher-level members of the device clients aren't enough for you or you need to add a custom device client, you would want to read this to learn how to work directly with the AllJoyn service.
-[Go to WIKI page](https://github.com/dotMorten/AllJoynClientLib/wiki/Custom-DeviceClient-plugins)
+The DeviceProviders library is lower-level library that powers this library. If the higher-level members of the device clients aren't enough for you or you need to add a custom device client, you would want to read this to learn how to work directly with the AllJoyn service.<br/>
+[Go to wiki page](https://github.com/dotMorten/AllJoynClientLib/wiki/Custom-DeviceClient-plugins)
