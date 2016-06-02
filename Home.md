@@ -1,7 +1,7 @@
 ## Welcome to the AllJoynClientLib wiki!
 
 #### [Getting Started](https://github.com/dotMorten/AllJoynClientLib/wiki/Getting-Started)
-New to this library? Start here
+New to this library? Start here. <br/>
 [Go to wiki page](https://github.com/dotMorten/AllJoynClientLib/wiki/Getting-Started)
 
 
